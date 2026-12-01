@@ -14,6 +14,8 @@
 
 **To use:** [Host your own instance](https://github.com/RahulR100/mcstatusbot/blob/main/HOSTING.md). The central server is no longer accepting invites and will be shut down soon. See update below for further information.
 
+**Prefer not to self-host?** [Coppice](https://coppicebot.com/mcstatusbot/) is a hosted bot that accepts the same `/monitor`, `/status`, `/nickname`, `/default` and `/unmonitor` commands (not affiliated with this project).
+
 **Having trouble?** Check out the [FAQ](https://github.com/RahulR100/mcstatusbot/issues/154), [open an issue](https://github.com/RahulR100/mcstatusbot/issues/new), or [ask our Discord server](https://discord.gg/FVuSmQx5tJ).
 
 **Want to contribute a translation?** Read the [contributing guide](https://github.com/RahulR100/mcstatusbot/blob/main/CONTRIBUTING.md) here.
